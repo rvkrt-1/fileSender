@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="operSystemsKursovaya.vcxproj" Id="af95a404-7836-4d21-8451-1e03e3820ae6" />
+</Solution>

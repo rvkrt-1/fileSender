@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "operSyst.af95a404\\x64\\Debug\\ws2def.obj",
+            "outputs": [
+                "operSyst.af95a404\\x64\\Debug\\ws2def.h.obj.dt.module.json",
+                "operSyst.af95a404\\x64\\Debug\\ws2def.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
