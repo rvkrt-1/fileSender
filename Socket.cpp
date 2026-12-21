@@ -7,6 +7,7 @@
 #include <fstream>
 using namespace std;
 
+SOCKET dataExchange = INVALID_SOCKET;
 
 unsigned char key[32] = {
 	0x10, 0x21, 0x32, 0x43,
