@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "operSyst.af95a404\\x64\\Release\\Socket.obj",
+            "outputs": [
+                "operSyst.af95a404\\x64\\Release\\Socket.cpp.obj.dt.module.json",
+                "operSyst.af95a404\\x64\\Release\\Socket.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

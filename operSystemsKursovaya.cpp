@@ -21,6 +21,8 @@ bool sendAll(const char* data, int length);
 bool receiveAll(char* buffer, int length);
 bool sendAllEncrypted(const string& filename);
 bool receiveAllEncrypted();
+bool discoverServer(const char* broadcastPort, sockaddr_in& outServerAddr);
+void udpDiscoveryListener();
 
 extern SOCKET clientSocket;
 extern SOCKET serverSocket;
@@ -29,13 +31,13 @@ extern SOCKET dataExchange;
 atomic<bool> running = true;
 
 void receiveLoop() {
-	while (running) {
-		if (!receiveAllEncrypted()) {
-			cout << "Receiving failed or connection closed" << endl;
-			running = false;
-			break;
-		}
-	}
+    while (running) {
+        if (!receiveAllEncrypted()) {
+            cout << "Receiving failed or connection closed" << endl;
+            running = false;
+            break;
+        }
+    }
 }
 
 int main()
@@ -49,10 +51,15 @@ int main()
     int mode;
     cin >> mode;
 
+    thread discoveryThread;
+
     switch (mode) {
     case 1:
         if (!createServerSocket()) return 1;
         if (!startServerListening()) return 1;
+
+        // Запускаем UDP-обнаружение в отдельном потоке
+        discoveryThread = thread(udpDiscoveryListener);
 
         cout << "Waiting for client...\n";
 
@@ -75,7 +82,7 @@ int main()
 
     thread receiver(receiveLoop);    // Запускаем отдельный поток приёма
 
-    cout << "send FILE.### to send file\n";
+    cout << " TYPE 'send FILENAME.EXTENSHION' to send file\n";
     cout << "exit - close program\n";
 
     while (running) {
@@ -100,6 +107,9 @@ int main()
     // Прерываем блокирующий recv()
     shutdown(dataExchange, SD_BOTH);
     receiver.join();
+    if (discoveryThread.joinable()) {
+        discoveryThread.join();
+    }
     closesocket(clientSocket);
     closesocket(serverSocket);
     WSACleanup();

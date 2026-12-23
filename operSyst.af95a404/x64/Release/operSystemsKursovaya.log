@@ -1,0 +1,6 @@
+﻿  The vcpkg manifest was disabled, but we found a manifest file in C:\Users\Home PC\source\repos\operSystemsKursovaya\. You may want to enable vcpkg manifests in your properties page or pass /p:VcpkgEnableManifest=true to the msbuild invocation.
+  Socket.cpp
+C:\Users\Home PC\source\repos\operSystemsKursovaya\Socket.cpp(316,22): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+operSystemsKursovaya.obj : error LNK2001: неразрешенный внешний символ "void __cdecl server_findServerResponse(void)" (?server_findServerResponse@@YAXXZ).
+operSystemsKursovaya.obj : error LNK2001: неразрешенный внешний символ "bool __cdecl client_findServer(void)" (?client_findServer@@YA_NXZ).
+C:\Users\Home PC\source\repos\operSystemsKursovaya\x64\Release\operSystemsKursovaya.exe : fatal error LNK1120: неразрешенных внешних элементов: 2

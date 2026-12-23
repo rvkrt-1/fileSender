@@ -1,0 +1,2 @@
+C:\Users\Home PC\source\repos\operSystemsKursovaya\x64\Release\libcrypto-3-x64.dll
+C:\Users\Home PC\source\repos\operSystemsKursovaya\operSyst.af95a404\x64\Release\operSyst.4B34C49B.Up2Date

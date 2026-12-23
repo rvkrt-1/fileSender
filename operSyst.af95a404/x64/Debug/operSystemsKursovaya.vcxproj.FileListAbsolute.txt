@@ -1,1 +1,5 @@
 C:\Users\Home PC\source\repos\operSystemsKursovaya\x64\Debug\libcrypto-3-x64.dll
+C:\Users\Home PC\Desktop\operSystemsKursovaya\x64\Debug\libcrypto-3-x64.dll
+C:\Users\Home PC\Desktop\operSystemsKursovaya\operSyst.af95a404\x64\Debug\operSyst.4B34C49B.Up2Date
+C:\Users\Home PC\Desktop\operSystemsKursovaya — копия\x64\Debug\libcrypto-3-x64.dll
+C:\Users\Home PC\Desktop\operSystemsKursovaya — копия\operSyst.af95a404\x64\Debug\operSyst.4B34C49B.Up2Date
